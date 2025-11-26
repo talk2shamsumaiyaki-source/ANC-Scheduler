@@ -1,0 +1,5 @@
+{
+  "name": "ANC-Scheduler",
+  "description": "A comprehensive offline assistant for pregnant women to manage antenatal care (ANC) appointments and access essential health information. It features an appointment scheduler, a symptom-based first aid helper, a kick counter, a hospital bag checklist, and a notes section, all designed to work offline for maximum privacy and accessibility.",
+  "requestFramePermissions": []
+}
